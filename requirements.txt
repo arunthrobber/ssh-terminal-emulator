@@ -1,0 +1,11 @@
+# SSH Terminal Emulator Dependencies
+# Python SSH client library (fixed version to avoid public_blob issues)
+paramiko==3.4.0
+
+# Cryptographic library for secure connections
+cryptography>=3.3.0
+
+# Additional development dependencies (optional)
+# pytest>=6.0.0          # For testing (when tests are added)
+# black>=21.0.0          # Code formatting (when needed)
+# flake8>=3.8.0          # Code linting (when needed)
